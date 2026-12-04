@@ -1,0 +1,275 @@
+body {
+  margin: 0;
+  line-height: 1.5;
+  background-color: #111111;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f7f5ed;
+}
+
+img {
+  max-width: 150px;
+  height: auto;
+  display: block;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 0;
+  background: #da0000;
+  background: linear-gradient(90deg, rgba(218, 0, 0, 1) 0%, rgba(18, 2, 40, 1) 47%, rgba(18, 2, 40, 1) 53%, rgba(218, 0, 0, 1) 100%);
+  color: #FFFFFF;
+  z-index: 10;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  text-decoration: none;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30px;
+  width: 100px;
+  border-style: none;
+  border-color: none;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+  color: orangered;
+  background-color: #fbdc61;
+  text-decoration: none;
+  border-color: #111111;
+  border-radius: 50px;
+  box-shadow: inset 0 3px 8px rgba(255, 255, 255, 0.7),
+  inset 0 -4px 8px rgba(0, 0, 0, 0.2);
+}
+
+main section img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  opacity: 0.1;
+}
+
+main section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+main section img {
+  width: 250px;
+  height: 300px;
+  object-fit: contain;
+  padding: 30px;
+  border: 2px solid red;
+  border-radius: 20px;
+  background-color: #fbdc61;
+  opacity: 1;
+}
+
+main {
+  padding: 20px;
+}
+
+/* main section p {
+  opacity: 0;
+} */
+
+main section p:hover {
+  opacity: 1;
+}
+
+body {
+  padding-top: 130px;
+}
+
+.carte-perso p {
+  color:white;
+  padding: 15px;
+}
+
+.ryu {
+  background-image: url("../image/ryu.png");
+  /* background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../imgage/ryu.png"); */
+}
+
+.carte-perso {
+  position: relative;
+  width: 300px;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  background-color: #fbdc61;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.carte-perso::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.65);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  z-index: 1;
+}
+
+.carte-perso p {
+  position: relative;
+  z-index: 2;
+  color: #ffffff;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  padding: 50px;
+}
+
+.carte-perso:hover::after,
+.carte-perso:hover p {
+  opacity: 1;
+}
+
+.ryu {
+  background-image: url("../image/ryu.png");
+}
+
+.ken {
+  background-image: url("../image/ken.png");
+}
+
+.chunli {
+  background-image: url("../image/chun li.png");
+}
+
+.guile {
+  background-image: url("../image/guile.png");
+}
+
+.zangief {
+  background-image: url("../image/zangief.png");
+}
+
+.dhalsim {
+  background-image: url("../image/dhalsim.png");
+}
+
+.ehonda {
+  background-image: url("../image/honda.png");
+}
+
+.blanka {
+  background-image: url("../image/blanka.png");
+}
+
+.cammy {
+  background-image: url("../image/cammy.png");
+}
+
+.deejay {
+  background-image: url("../image/dee jay.png");
+}
+
+.juri {
+  background-image: url("../image/juri.png");
+}
+
+.luke {
+  background-image: url("../image/luke.png");
+}
+
+.jamie {
+  background-image: url("../image/jamie.png");
+}
+
+.kimberly {
+  background-image: url("../image/kimberly.png");
+}
+
+.manon {
+  background-image: url("../image/manon.png");
+}
+
+.marisa {
+  background-image: url("../image/marisa.png");
+}
+
+.lily {
+  background-image: url("../image/lily.png");
+}
+
+.jp {
+  background-image: url("../image/jp.png");
+}
+
+.rashid {
+  background-image: url("../image/rashid.png");
+}
+
+.aki {
+  background-image: url("../image/aki.png");
+}
+
+.ed {
+  background-image: url("../image/ed.png");
+}
+
+.akuma {
+  background-image: url("../image/akuma.png");
+}
+
+.mbison {
+  background-image: url("../image/bison.png");
+}
+
+.terry {
+  background-image: url("../image/terry.png");
+}
+
+.mai {
+  background-image: url("../image/mai.png");
+}
+
+.elena {
+  background-image: url("../image/elena.png");
+}
+
+.sagat {
+  background-image: url("../image/sagat.png");
+}
+
+.cviper {
+  background-image: url("../image/viper.png");
+}
+
+.alex {
+  background-image: url("../image/alex.png");
+}
+
+.ingrid {
+  background-image: url("../image/ingrid.png");
+}
+
+.yasmine {
+  background-image: url("../image/yasmine.png");
+}
+
+.arjun {
+  background-image: url("../image/arjun.png");
+}
