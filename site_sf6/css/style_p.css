@@ -67,9 +67,9 @@ main section img:hover {
   opacity: 0.1;
 }
 
-main section {
+main {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
   gap: 30px;
 }
@@ -118,6 +118,7 @@ body {
   background-size: cover;
   background-position: center;
   background-color: #fbdc61;
+  border: solid 3px #c00005;
   border-radius: 15px;
   overflow: hidden;
 }
