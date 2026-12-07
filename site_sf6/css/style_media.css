@@ -1,0 +1,15 @@
+@media (max-width: 768px) {
+    main div section {
+        color: #da0000;
+    }
+
+    main div section img {
+        max-width: 50%;
+        justify-content: center;
+    }
+
+    .description-mobile {
+        display: block;
+        color: #da0000;
+    }
+}

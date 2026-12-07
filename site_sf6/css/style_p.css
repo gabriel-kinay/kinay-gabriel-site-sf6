@@ -62,25 +62,25 @@ nav ul li a:hover {
   transition: 0.5s;
 }
 
-main section img:hover {
+main div section img:hover {
   transform: scale(1.1);
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
   opacity: 0.1;
 }
 
-main {
+main div {
   display: flex;
-  flex-direction: row;
   align-items: center;
   gap: 30px;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
-main section {
+main div section {
   padding: 10px;
 }
 
-main section img {
+main div section img {
   width: 250px;
   height: 300px;
   object-fit: contain;
@@ -95,11 +95,7 @@ main {
   padding: 20px;
 }
 
-/* main section p {
-  opacity: 0;
-} */
-
-main section p:hover {
+main div section p:hover {
   opacity: 1;
 }
 
@@ -110,6 +106,10 @@ body {
 .carte-perso p {
   color:white;
   padding: 15px;
+}
+
+.description-mobile {
+  display: none;
 }
 
 .ryu {
