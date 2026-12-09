@@ -6,7 +6,7 @@ body {
   color: #f7f5ed;
 }
 
-img {
+a img {
   max-width: 150px;
   height: auto;
   display: block;
