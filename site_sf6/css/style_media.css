@@ -28,44 +28,45 @@
     .entete a {
         color: white;
         text-decoration: none;
-    }
-
-    .entete>a {
         font-weight: bold;
     }
 
-    .menu {
-        display: flex;
-        gap: 20px;
-    }
+
 
     #burger {
         background: #fbdc61;
         padding: 10px 15px;
         border: none;
         border-radius: 6px;
-        cursor: pointer;
-        display: none;
-    }   
-
-    @media (max-width: 767px) {
-        #burger {
-            display: block;
-        }
-
-        .entete {
-            flex-wrap: wrap;
-        }
-
-        .menu {
-            display: none;
-            width: 100%;
-            flex-direction: column;
-        }
-
-        .menu.ouverte {
-            display: flex;
-            margin-top: 16px;
-        }
+        display: block;
+        position: absolute;
     }
+
+    .entete {
+        flex-wrap: wrap;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu.ouverte {
+        display: flex;
+        margin-top: 16px;
+    }
+
+    header img {
+        width: 20%;
+        padding-right: 250px;
+    }
+
+    #theme:hover {
+        color: white;
+        background-color: initial;
+        border-color: white;
+    }
+
 }
