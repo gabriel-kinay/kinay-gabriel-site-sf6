@@ -143,13 +143,12 @@ body {
 
 .swiper {
     max-width: 800px;
-    --swiper-theme-color: #4B00EB;
+    --swiper-theme-color: #fbdc61;
 }
 
 .swiper-slide img {
     display: block;
     width: 100%;
-    aspect-ratio: 16/9;
     object-fit: cover;
 }
 
