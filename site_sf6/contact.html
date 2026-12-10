@@ -11,25 +11,7 @@
     <link rel="shortcut icon" href="image/favicon/favicon.ico">
     <link rel="apple-touch-icon" sizes="180x180" href="image/favicon/apple-touch-icon.png">
     <link rel="manifest" href="image/favicon/site.webmanifest">
-    <link rel="stylesheet" href="css/style_p.css">
-    <link rel="stylesheet" href="css/style_media.css">
-    <script src="js/script.js" defer></script>
-</head>
-
-<body>
-    <!DOCTYPE html>
-<html lang="fr">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="description" content="vous recherchez quelques choses sur street fighter, c'est surement sur ce site">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personnage</title>
-    <link rel="icon" type="image/png" href="image/favicon/favicon-96x96.png" sizes="96x96">
-    <link rel="icon" type="image/svg+xml" href="image/favicon/favicon.svg">
-    <link rel="shortcut icon" href="image/favicon/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="image/favicon/apple-touch-icon.png">
-    <link rel="manifest" href="image/favicon/site.webmanifest">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
     <link rel="stylesheet" href="css/style_p.css">
     <link rel="stylesheet" href="css/style_media.css">
     <script src="js/script.js" defer></script>
@@ -45,11 +27,24 @@
         <nav id="menu" class="menu">
             <ul>
                 <li> <a href="personnage.html"> Accueil</a> </li>
-                <li> <a href="index.html"> histoire</a> </li>
-                <li> <a href="contact.html"> Personnage</a> </li>
+                <li> <a href="index.html"> Histoire</a> </li>
+                <li> <a href="contact.html"> Contact</a> </li>
             </ul>
         </nav>
     </header>
+
+    <div class="swiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="image/artwork.webp" alt="Illustration 1"></div>
+            <div class="swiper-slide"><img src="image/tt-les-persos.webp" alt="Illustration 2"></div>
+            <div class="swiper-slide"><img src="image/image-bison.webp" alt="Illustration 3"></div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
 
 
 

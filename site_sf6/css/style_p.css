@@ -141,9 +141,16 @@ body {
   }
 }
 
-.ryu {
-  background-image: url("../image/ryu.png");
-  /* background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../imgage/ryu.png"); */
+.swiper {
+    max-width: 800px;
+    --swiper-theme-color: #4B00EB;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
 }
 
 .carte-perso {
