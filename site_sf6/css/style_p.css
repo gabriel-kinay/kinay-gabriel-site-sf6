@@ -142,14 +142,14 @@ body {
 }
 
 .swiper {
-    max-width: 800px;
-    --swiper-theme-color: #fbdc61;
+  max-width: 800px;
+  --swiper-theme-color: #fbdc61;
 }
 
 .swiper-slide img {
-    display: block;
-    width: 100%;
-    object-fit: cover;
+  display: block;
+  width: 100%;
+  object-fit: cover;
 }
 
 .carte-perso {
@@ -208,6 +208,65 @@ body.light main div section img {
   color: orangered;
   border-color: #fbdc61;
 }
+
+.faq {
+  display: block;
+  border-radius: 16px;
+  justify-content: center;
+  grid-template-columns: auto;
+  grid-column: 5;
+  padding: 50px;
+
+}
+
+.faq h2 {
+  display: block;
+  text-align: center;
+  color: #da0000;
+}
+
+details {
+  background: #fbdc61;
+  color: orangered;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .06);
+  border: solid #da0000 2px;
+}
+
+summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  background: linear-gradient(90deg, rgba(218, 0, 0, 1) 0%, rgba(18, 2, 40, 1) 47%, rgba(18, 2, 40, 1) 53%, rgba(218, 0, 0, 1) 100%);
+  align-items: center;
+  padding: 20px 5%;
+}
+
+.footer-logo {
+  width: 33%;
+  text-align: left;
+}
+
+.footer-logo img {
+  width: 170px;
+}
+
+.droite {
+  width: 33%;
+  text-align: center;
+}
+
+.gauche {
+  width: 33%;
+  text-align: right;
+}
+
 
 .ryu {
   background-image: url("../image/ryu.png");
