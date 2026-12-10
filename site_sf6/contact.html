@@ -36,6 +36,7 @@
     </header>
 
     <div class="swiper">
+        <h2>Illustrations</h2>
         <div class="swiper-wrapper">
             <div class="swiper-slide"><img src="image/images-style8.webp" alt="Illustration 1"></div>
             <div class="swiper-slide"><img src="image/images-style9.webp" alt="Illustration 2"></div>
@@ -91,6 +92,36 @@
             </div>
         </details>
     </section>
+
+    <div class="partie">
+        <h2>Inscription</h2>
+        <fieldset>
+            <form class="form" action="/reserver" method="post">
+                <label for="nom">Pseudo</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="date">Date du premier Steet Fighter joué</label>
+                <input type="date" id="date" name="date" min="1987-08-30" required>
+
+                <label for="places">A quel Steet Fighter jouez vous</label>
+                <input type="number" id="places" name="places" min="1" max="6">
+
+                <label for="message">Pourquoi jouez vous à Steet Fighter</label>
+                <textarea id="message" name="message" rows="3"></textarea>
+
+                <p>
+                    <input type="checkbox" id="lettre" name="lettre">
+                    <label for="lettre">Avez vous le dernier Steet Fighter</label>
+                </p>
+
+                <button type="submit">Enregister</button>
+            </form>
+    </div>
+    </fieldset>
+
 
 
     <footer>

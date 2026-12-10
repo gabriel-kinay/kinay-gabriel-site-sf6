@@ -16,6 +16,14 @@ if (boutonTheme) {
     });
 }
 
+const formulaire = document.querySelector("form");
+
+formulaire.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    formulaire.reset();
+});
+
 const burger = document.querySelector("#burger");
 
 const menu = document.querySelector("#menu");
