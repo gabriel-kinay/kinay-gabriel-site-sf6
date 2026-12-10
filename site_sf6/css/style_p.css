@@ -144,11 +144,9 @@ body {
 .swiper {
   max-width: 800px;
   --swiper-theme-color: #fbdc61;
-  padding-top: 90px;
 }
 
-.swiper h2 {
-  display: block;
+.titre-swiper {
   text-align: center;
   color: #da0000;
 }

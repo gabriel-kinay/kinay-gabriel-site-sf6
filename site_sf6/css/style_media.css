@@ -1,11 +1,73 @@
 @media (max-width: 768px) {
+
+    .entete {
+        box-sizing: border-box;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 12px 16px;
+    }
+
+    header a img {
+        width: 90px;
+    }
+
+    .entete a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    #burger {
+        background: #fbdc61;
+        margin-left: 37px;
+        align-content: center;
+        border: none;
+        padding: 10px;
+        border: #da0000 solid 2px;
+        border-radius: 6px;
+        display: block;
+        color: #da0000;
+    }
+
+    #theme {
+        position: absolute;
+        top: 16px;
+        right: 11px;
+        padding: 6px 12px;
+        border: 2px solid #ffffff;
+        border-radius: 50px;
+        background: transparent;
+        color: #ffffff;
+    }
+
+    #theme:hover {
+        color: white;
+        background-color: initial;
+        border-color: white;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+    }
+
+    .menu.ouverte {
+        display: block;
+    }
+
+    .menu ul {
+        flex-direction: row;
+        justify-content: space-around;
+        gap: 5px;
+    }
+
     main div section {
         color: #da0000;
     }
 
     main div section img {
         max-width: 50%;
-        justify-content: center;
     }
 
     .description-mobile {
@@ -17,66 +79,41 @@
         display: none;
     }
 
-    .entete {
+    .swiper {
+        width: 90%;
+    }
+
+    .swiper-slide img {
+        height: 250px;
+        object-fit: contain;
+    }
+
+    .faq {
+        padding: 20px;
+    }
+
+    .partie fieldset {
+        min-width: 0;
+        margin: 0;
+        padding: 0 16px;
+    }
+
+    .partie form {
+        box-sizing: border-box;
         display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 16px;
-        background: linear-gradient(90deg, rgba(218, 0, 0, 1) 0%, rgba(18, 2, 40, 1) 47%, rgba(18, 2, 40, 1) 53%, rgba(218, 0, 0, 1) 100%);
-        flex-wrap: wrap;
-    }
-
-    .entete a {
-        color: white;
-        text-decoration: none;
-        font-weight: bold;
-    }
-
-    #burger {
-        background: #fbdc61;
-        padding: 10px 15px;
-        border: none;
-        border-radius: 6px;
-        display: block;
-        position: absolute;
-        color: #da0000;
-    }
-
-    .menu {
-        display: none;
-        width: 100%;
         flex-direction: column;
-        gap: 20px;
+        width: 100%;
+        padding: 16px;
     }
 
-    .menu.ouverte {
-        display: flex;
-        margin-top: 16px;
+    .partie input:not([type="checkbox"]),
+    .partie textarea {
+        box-sizing: border-box;
+        width: 100%;
     }
 
     .footer-logo img {
         width: 100px;
         height: auto;
     }
-
-    .faq {
-        display: block;
-        border-radius: 16px;
-        justify-content: center;
-        grid-template-columns: auto;
-        grid-column: 5;
-        padding: 50px;
-    }
-
-    header a img {
-        width: 20%;
-        padding-right: 250px;
-    }
-
-    #theme:hover {
-        color: white;
-        background-color: initial;
-        border-color: white;
-    }
-
 }
