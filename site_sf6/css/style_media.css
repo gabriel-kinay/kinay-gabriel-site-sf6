@@ -52,6 +52,11 @@
         width: 100%;
     }
 
+    .img-accueil {
+        max-width: 20%;
+        height: auto;
+    }
+
     .menu.ouverte {
         display: block;
     }

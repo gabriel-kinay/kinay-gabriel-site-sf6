@@ -134,10 +134,29 @@ body {
     padding: 30px;
   }
 
+  .carte-perso p a {
+    color: #da0000;
+  }
+
+  h3 {
+    color: #da0000;
+  }
+
+  .description {
+    display: block;
+    border-radius: 16px;
+    justify-content: center;
+    grid-template-columns: auto;
+    grid-column: 4;
+    padding: 200px;
+
+  }
+
   main div section img:hover {
     transform: scale(1.1);
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
     opacity: 0.1;
+    transition: 0.3s;
   }
 }
 
@@ -179,7 +198,6 @@ body {
   transition: opacity 0.25s ease;
   z-index: 1;
 }
-
 
 body.light {
   background-color: #f7f5ed;
@@ -295,7 +313,6 @@ button {
   color: #fff;
   font: inherit;
   font-weight: 800;
-  cursor: pointer;
 }
 
 button:hover {
@@ -344,6 +361,17 @@ footer {
   text-align: right;
 }
 
+.denjin {
+  background-image: url("../image/denjin-bg.png");
+}
+
+.tech {
+  background-image: url("../image/tech-ryu-bg.png");
+}
+
+.moi {
+  background-image: url("../image/moi.png");
+}
 
 .ryu {
   background-image: url("../image/ryu.png");
@@ -471,4 +499,45 @@ footer {
 
 .arjun {
   background-image: url("../image/arjun.png");
+}
+
+/* Page Ryu */
+.entete-ryu {
+  box-sizing: border-box;
+  flex-direction: row;
+  gap: 20px;
+  padding: 10px 20px;
+}
+
+.entete-ryu a {
+  flex-shrink: 0;
+}
+
+.entete-ryu h1,
+.entete-ryu p {
+  margin: 0;
+}
+
+.img-ryu {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Page Ryu sur téléphone : l'en-tête défile avec la page */
+@media (max-width: 768px) {
+  .entete-ryu {
+    position: static;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 16px;
+  }
+
+  .entete-ryu h1 {
+    font-size: 1.4rem;
+  }
+
+  body:has(.entete-ryu) {
+    padding-top: 0;
+  }
 }
