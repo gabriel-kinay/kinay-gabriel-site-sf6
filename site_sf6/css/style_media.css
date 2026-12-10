@@ -39,6 +39,7 @@
         border-radius: 6px;
         display: block;
         position: absolute;
+        color: #da0000;
     }
 
     .menu {
@@ -51,6 +52,20 @@
     .menu.ouverte {
         display: flex;
         margin-top: 16px;
+    }
+
+    .footer-logo img {
+        width: 100px;
+        height: auto;
+    }
+
+    .faq {
+        display: block;
+        border-radius: 16px;
+        justify-content: center;
+        grid-template-columns: auto;
+        grid-column: 5;
+        padding: 50px;
     }
 
     header a img {
