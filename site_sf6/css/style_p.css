@@ -319,6 +319,17 @@ button:hover {
   background-color: #da0000;
 }
 
+.cont {
+  display: flex;
+  grid-template-columns: auto;
+  columns: 3;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 100px;
+}
+
+
+
 details {
   background: #fbdc61;
   color: orangered;
@@ -359,6 +370,18 @@ footer {
 .gauche {
   width: 33%;
   text-align: right;
+}
+
+.telephone {
+  background-image: url("../image/telephone.png");
+}
+
+.github {
+  background-image: url("../image/github.png");
+}
+
+.mail {
+  background-image: url("../image/mail.png");
 }
 
 .denjin {
